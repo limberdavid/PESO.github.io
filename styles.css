@@ -1,0 +1,172 @@
+:root {
+    --primary: #6366f1;
+    --secondary: #22c55e;
+    --danger: #ef4444;
+    --bg: #0f172a;
+    --card: rgba(255,255,255,0.08);
+    --border: rgba(255,255,255,0.15);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(circle at top, #1e293b, #020617);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    min-height: 100vh;
+}
+
+.topbar {
+    padding: 1.5rem;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+}
+
+.topbar h1 {
+    font-size: 2rem;
+    letter-spacing: 3px;
+}
+
+.topbar span {
+    font-size: 0.85rem;
+    opacity: 0.7;
+}
+
+.app {
+    max-width: 1100px;
+    margin: auto;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    padding: 2rem;
+}
+
+.muted {
+    opacity: 0.6;
+    margin-bottom: 1.5rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+}
+
+.field label {
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+.field input {
+    width: 100%;
+    padding: 0.8rem;
+    margin-top: 0.3rem;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: white;
+}
+
+.field input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.segmented {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.4rem;
+}
+
+.segmented button {
+    flex: 1;
+    padding: 0.7rem;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+}
+
+.segmented button.active {
+    background: var(--primary);
+}
+
+.btn-primary {
+    width: 100%;
+    margin-top: 1.8rem;
+    padding: 1rem;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--primary), #818cf8);
+    color: white;
+    font-size: 1.05rem;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+.result-card {
+    text-align: center;
+}
+
+.imc-circle {
+    width: 180px;
+    height: 180px;
+    margin: 1.5rem auto;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--secondary), #16a34a);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.imc-circle span {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.recommendation {
+    opacity: 0.85;
+    line-height: 1.6;
+}
+
+.history-item {
+    border-bottom: 1px solid var(--border);
+    padding: 0.8rem 0;
+    font-size: 0.9rem;
+}
+
+.btn-danger {
+    width: 100%;
+    margin-top: 1rem;
+    padding: 0.7rem;
+    background: transparent;
+    border: 1px solid var(--danger);
+    color: var(--danger);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn-danger:hover {
+    background: var(--danger);
+    color: white;
+}
+
+.hidden {
+    display: none;
+}
